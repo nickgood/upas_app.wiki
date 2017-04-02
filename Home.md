@@ -1,1 +1,1 @@
-Welcome to the UPAS app wiki. Read the wiki learn about the app.
+Welcome to the UPAS web app wiki. Read the wiki learn about the app.
