@@ -9,7 +9,7 @@ http://138.68.250.209:3838/upas_app/
 
 Run the latest development versions via shiny apps:
 
-  https://nickgood.shinyapps.io/app_dev/
+  https://nickgood.shinyapps.io/upas_app/
 
   or in a local RStudio session:
 
